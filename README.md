@@ -93,6 +93,7 @@ certificates, email infrastructure and internet-facing assets.
 | theHarvester         | Collect publicly available email addresses, hosts and domain information          | [GitHub](https://github.com/laramies/theHarvester) |
 | SpiderFoot           | Automate OSINT collection and correlate public information                        | [GitHub](https://github.com/smicallef/spiderfoot)  |
 | Maltego              | Visualize relationships between domains, people, organizations and infrastructure | [Website](https://www.maltego.com/)                |
+| UserSearch           | Username, email and phone research across public and premium data in one platform | [Website](https://usersearch.com/)                 |
 | Recon-ng             | Modular framework for web reconnaissance                                          | [GitHub](https://github.com/lanmaster53/recon-ng)  |
 | OSINT Framework      | Directory of OSINT tools and resources                                            | [Website](https://osintframework.com/)             |
 | ICANN Lookup (WHOIS) | Look up domain registration information where available                           | [Website](https://lookup.icann.org/)               |
@@ -100,6 +101,9 @@ certificates, email infrastructure and internet-facing assets.
 | crt.sh               | Search public Certificate Transparency logs                                       | [Website](https://crt.sh/)                         |
 | DNSDumpster          | Explore DNS records and domain infrastructure                                     | [Website](https://dnsdumpster.com/)                |
 | SecurityTrails       | Domain, DNS and historical DNS intelligence                                       | [Website](https://securitytrails.com/)             |
+
+UserSearch: some username searches need no account; full access requires
+an account, and premium data is paid.
 
 ## 4. Domain, DNS and Subdomain Enumeration
 
